@@ -1,0 +1,3 @@
+model,veri,tohum,lr,accuracy,macro_f1,weighted_f1,gpu_lat_med_ms,gpu_lat_p95_ms,cpu_lat_med_ms,cpu_lat_p95_ms,throughput_ornek_sn,peak_mem_mb,disk_mb,params_total,params_emb,vocab_size,not
+svm,ttc3600,42,,0.9463,0.9458,0.9458,,,0.685,0.816,1813.7,268.4,7.83,,,108472,
+svm,sentiturca,42,,0.8385,0.8028,0.838,,,0.445,0.63,11375.9,659.6,10.96,,,315535,

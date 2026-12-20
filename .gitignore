@@ -2,12 +2,14 @@
 data/*
 !data/.gitkeep
 
-# Eğitim çıktıları / checkpoint'ler
+# Eğitim çıktıları / checkpoint'ler / kaydedilmiş modeller (scriptle yeniden üretilir)
 out/
 **/out/
 checkpoints/
 *.bin
 *.safetensors
+*.joblib
+*.pkl
 
 # Python
 __pycache__/

@@ -1,0 +1,9 @@
+veri_seti,model,hf_id,max_len,batch,lr,epoch,train_n,val_n,test_n,param_toplam_M,param_gomme_M,param_govde_bas_M,tok_medyan,tok_p90,tok_max,val_accuracy,val_macro_f1,egitim_suresi_sn,egitim_tepe_bellek_MB,gpu_b1_medyan_ms,gpu_b1_p95_ms,gpu_b32_ornek_sn,cikarim_tepe_bellek_MB,disk_MB,cpu_b1_medyan_ms,not
+sentiturca,BERTurk,dbmdz/bert-base-turkish-cased,128,32,2e-5,1,5000,8905,8934,110.6,25.0,85.6,44,141,1331,0.8232,0.779,30,3099,39.44,67.03,560,1406,422,364.9,GPU batch=1 olcumu supheli (baska calistirmada 11 ms)
+sentiturca,DistilBERTurk,dbmdz/distilbert-base-turkish-cased,128,32,2e-5,1,5000,8905,8934,68.1,25.0,43.1,44,141,1331,0.7088,0.4152,15,1728,7.1,9.66,1104,891,260,135.7,Cogunluk sinifina coktu (1 epoch yetersiz)
+sentiturca,Multilingual MiniLM,microsoft/Multilingual-MiniLM-L12-H384,128,32,2e-5,1,5000,8905,8934,117.7,96.2,21.4,51,164,1435,0.7087,0.4148,20,2236,11.62,19.55,1635,1412,449,73.5,Cogunluk sinifina coktu (1 epoch yetersiz)
+sentiturca,Cosmos Small,ytu-ce-cosmos/turkish-small-bert-uncased,128,32,2e-5,1,5000,8905,8934,29.5,16.6,12.9,42,133,1184,0.7282,0.4951,5,766,4.32,6.18,3462,414,113,41.7,Ogrenmeye yeni basliyor
+ttc3600,BERTurk,dbmdz/bert-base-turkish-cased,256,16,2e-5,1,2520,540,540,110.6,25.0,85.6,268,843,4398,0.9407,0.9402,29,3111,11.79,13.31,286,1478,422,485.8,
+ttc3600,DistilBERTurk,dbmdz/distilbert-base-turkish-cased,256,16,2e-5,1,2520,540,540,68.1,25.0,43.1,268,843,4398,0.9056,0.9053,22,1728,11.01,22.43,572,975,260,778.4,CPU ve GPU batch=1 olcumleri supheli
+ttc3600,Multilingual MiniLM,microsoft/Multilingual-MiniLM-L12-H384,256,16,2e-5,1,2520,540,540,117.7,96.2,21.4,315,972,5396,0.9148,0.9136,16,2245,12.05,56.85,735,1459,449,140.0,GPU p95 sicramasi; dogrulama kaybi yuksek (1.25)
+ttc3600,Cosmos Small,ytu-ce-cosmos/turkish-small-bert-uncased,256,16,2e-5,1,2520,540,540,29.5,16.6,12.9,244,750,4145,0.7944,0.7925,10,770,7.72,15.52,1612,476,113,125.8,"Dogrulama kaybi yuksek (1.06), daha fazla epoch gerekli"

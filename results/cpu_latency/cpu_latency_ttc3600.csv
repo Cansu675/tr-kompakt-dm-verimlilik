@@ -1,0 +1,4 @@
+model,veri,max_len,n_reps,cpu_threads_all,cpu_lat_1thread_med_ms,cpu_lat_1thread_p95_ms,cpu_lat_allcores_med_ms,cpu_lat_allcores_p95_ms
+berturk,ttc3600,256,500,16,477.195,507.795,136.125,161.557
+distilberturk,ttc3600,256,500,16,231.818,278.464,66.888,80.698
+mminilm,ttc3600,256,500,16,142.788,152.546,45.099,57.196

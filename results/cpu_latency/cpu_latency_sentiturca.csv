@@ -1,0 +1,4 @@
+model,veri,max_len,n_reps,cpu_threads_all,cpu_lat_1thread_med_ms,cpu_lat_1thread_p95_ms,cpu_lat_allcores_med_ms,cpu_lat_allcores_p95_ms
+berturk,sentiturca,128,500,16,234.212,262.769,83.956,94.812
+distilberturk,sentiturca,128,500,16,113.794,120.966,39.118,44.054
+mminilm,sentiturca,128,500,16,64.905,69.123,24.413,29.005

@@ -1,0 +1,23 @@
+# Veri (büyük/indirilebilir dosyalar - CLAUDE.md'deki talimatlarla yeniden indirilir)
+data/*
+!data/.gitkeep
+
+# Eğitim çıktıları / checkpoint'ler
+out/
+**/out/
+checkpoints/
+*.bin
+*.safetensors
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

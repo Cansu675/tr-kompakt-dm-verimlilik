@@ -12,7 +12,7 @@ Bu dosya, proje klasöründe çalışan Claude Code için bağlam notudur. Proje
 - **Proje başlığı:** Türkçe Haber Sınıflandırma ve Duygu Analizinde Tek Dilli ve Çok Dilli Kompakt Dil Modellerinin Başarım, Çıkarım Süresi ve Bellek Tüketimi Açısından Verimlilik Analizi
 - **Ana fikir:** Tam boyutlu ve kompakt dil modellerinin Macro-F1 başarımı ile gecikme, bellek ve disk kullanımı arasındaki ödünleşimi, iki görevde (haber kategorisi + duygu analizi) aynı protokolle karşılaştırmak.
 - **Form A'nın özgün yönü:** Multilingual MiniLM'in Transformer gövdesi küçük (~21M), ama çok dilli kelime dağarcığı yüzünden gömme katmanı büyük (~96M). Bu sayede "küçük model" kavramının **parametre sayısıyla mı, işlem yüküyle mi** tanımlanması gerektiği sınanıyor.
-- **Ekip:** Pelin ÖZTÜRK (yürütücü; veri, SVM, BERTurk), Grup Üyesi 2 (DistilBERTurk ve MiniLM ince ayarı), Grup Üyesi 3 (ölçümler, analiz, web arayüzü). Öğrenci numaraları formda `2105410XX` olarak bırakıldı ve henüz doldurulmadı.
+- **Ekip:** Pelin Öztürk 230290025 (veri, SVM, BERTurk), Zeynep Buse Gürbüz 230290037 (DistilBERTurk ve MiniLM ince ayarı), Cansu Keskin 230290055 (ölçümler, analiz, web arayüzü). Yürütücü ayrımı yok, roller eşit dağıtıldı.
 - **Durum (Aralık 2026):** Öneri formu tamamlandı. Ön deneme not defteri hazır. Sunum yaklaşıyor.
 
 ---

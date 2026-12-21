@@ -1,0 +1,4 @@
+model,veri,tohum,lr,train_n,val_n,test_n,accuracy,macro_f1,gpu_lat_med_ms,gpu_lat_p95_ms,throughput,peak_mem_mb,disk_mb,params_total,params_emb,cpu_lat_1thread_med_ms,cpu_lat_allcores_med_ms,cpu_lat_med_ms
+berturk,sentiturca,42,2e-05,15000,2000,8934,0.861,0.8331,11.165,17.934,583.1,4896.4,422.0,110.6,25.0,234.212,83.956,83.956
+distilberturk,sentiturca,42,5e-05,15000,2000,8934,0.8275,0.7943,5.882,7.926,1195.5,4890.4,259.8,68.1,25.0,113.794,39.118,39.118
+mminilm,sentiturca,42,5e-05,15000,2000,8934,0.8176,0.7633,11.336,16.585,1613.2,4851.4,448.8,117.7,96.2,64.905,24.413,24.413

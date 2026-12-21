@@ -1,0 +1,12 @@
+              precision    recall  f1-score   support
+
+     ekonomi     0.9121    0.9222    0.9171        90
+ kultursanat     0.9667    0.9667    0.9667        90
+      saglik     0.9556    0.9556    0.9556        90
+     siyaset     0.9778    0.9778    0.9778        90
+        spor     0.9889    0.9889    0.9889        90
+   teknoloji     0.9438    0.9333    0.9385        90
+
+    accuracy                         0.9574       540
+   macro avg     0.9575    0.9574    0.9574       540
+weighted avg     0.9575    0.9574    0.9574       540

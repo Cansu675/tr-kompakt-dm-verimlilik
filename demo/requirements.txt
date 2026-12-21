@@ -3,3 +3,6 @@ joblib
 numpy
 scikit-learn
 pandas
+torch
+transformers
+sentencepiece

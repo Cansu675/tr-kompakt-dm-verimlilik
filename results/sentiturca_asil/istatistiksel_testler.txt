@@ -1,0 +1,16 @@
+================ SentiTurca (n=8934, tohum=42) ================
+
+-- Nokta Macro-F1 --
+  berturk: macro_f1=0.8322
+  distilberturk: macro_f1=0.7944
+  mminilm: macro_f1=0.7587
+
+-- McNemar testi (exact, iki yonlu) --
+  berturk vs distilberturk: n10=607, n01=304, p=5.512e-24  -> anlamli (p<0.05)
+  berturk vs mminilm: n10=995, n01=398, p=3.144e-59  -> anlamli (p<0.05)
+  distilberturk vs mminilm: n10=725, n01=431, p=4.545e-18  -> anlamli (p<0.05)
+
+-- Bootstrap %95 GA, Macro-F1 farki (1000 tekrar) --
+  berturk - distilberturk: nokta_fark=+0.0378  %95 GA=[+0.0302, +0.0456]  (0'i kapsamiyor -> anlamli)
+  berturk - mminilm: nokta_fark=+0.0735  %95 GA=[+0.0646, +0.0829]  (0'i kapsamiyor -> anlamli)
+  distilberturk - mminilm: nokta_fark=+0.0357  %95 GA=[+0.0273, +0.0446]  (0'i kapsamiyor -> anlamli)

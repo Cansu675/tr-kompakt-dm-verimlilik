@@ -1,0 +1,16 @@
+================ TTC-3600 (n=540, tohum=42) ================
+
+-- Nokta Macro-F1 --
+  berturk: macro_f1=0.9721
+  distilberturk: macro_f1=0.9574
+  mminilm: macro_f1=0.9481
+
+-- McNemar testi (exact, iki yonlu) --
+  berturk vs distilberturk: n10=12, n01=4, p=0.07681  -> anlamli degil
+  berturk vs mminilm: n10=19, n01=6, p=0.01463  -> anlamli (p<0.05)
+  distilberturk vs mminilm: n10=15, n01=10, p=0.4244  -> anlamli degil
+
+-- Bootstrap %95 GA, Macro-F1 farki (1000 tekrar) --
+  berturk - distilberturk: nokta_fark=+0.0147  %95 GA=[+0.0002, +0.0298]  (0'i kapsamiyor -> anlamli)
+  berturk - mminilm: nokta_fark=+0.0240  %95 GA=[+0.0073, +0.0413]  (0'i kapsamiyor -> anlamli)
+  distilberturk - mminilm: nokta_fark=+0.0093  %95 GA=[-0.0081, +0.0254]  (0'i kapsiyor -> anlamli degil)

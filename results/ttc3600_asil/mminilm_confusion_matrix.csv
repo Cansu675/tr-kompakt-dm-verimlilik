@@ -1,7 +1,7 @@
 ,ekonomi,kultursanat,saglik,siyaset,spor,teknoloji
-ekonomi,81,1,1,2,2,3
-kultursanat,0,87,2,0,0,1
+ekonomi,79,1,1,2,2,5
+kultursanat,0,85,1,0,0,4
 saglik,1,0,87,0,0,2
-siyaset,2,1,0,87,0,0
-spor,1,2,0,0,87,0
-teknoloji,1,1,4,1,0,83
+siyaset,1,0,0,89,0,0
+spor,1,1,0,0,87,1
+teknoloji,0,1,3,1,0,85

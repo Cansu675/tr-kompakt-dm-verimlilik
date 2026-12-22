@@ -35,6 +35,19 @@ TRANSFORMER_DISPLAY_NAMES = {
 }
 SVM_LABEL = "SVM (referans, TF-IDF + LinearSVC)"
 
+TTC3600_LABEL = "Haber Kategorisi (TTC-3600)"
+SENTITURCA_LABEL = "Duygu Analizi (SentiTurca)"
+EXAMPLES = [
+    [TTC3600_LABEL, "Merkez Bankasi, politika faizini degistirmeyerek piyasalarin beklentisini karsiladi; ekonomistler bu kararin enflasyonla mucadelede temkinli bir durus oldugunu belirtti."],
+    [TTC3600_LABEL, "Yeni sergide cagdas sanatcilarin tuval calismalari ve heykelleri bir araya geldi; kurator, sergide gelenekselle modern uslubun bulustugunu soyledi."],
+    [TTC3600_LABEL, "Uzmanlar, duzenli egzersiz ve dengeli beslenmenin bagisiklik sistemini gucleendirdigini, kronik hastalik riskini de azalttigini vurguladi."],
+    [TTC3600_LABEL, "Meclis'te gorusulen yeni yasa tasarisi uzerine muhalefet ve iktidar partileri arasinda sert tartismalar yasandi."],
+    [TTC3600_LABEL, "Galatasaray, deplasmanda oynadigi macta son dakika goluyle kazanarak puan farkini uce cikardi."],
+    [TTC3600_LABEL, "Sirket, yapay zeka destekli yeni islemcisini tanitti; islemcinin onceki modele gore enerji verimliliginde belirgin bir artis sagladigi aciklandi."],
+    [SENTITURCA_LABEL, "Film boyunca hic sikilmadim, senaryo akiciydi ve oyunculuklar gercekten basariliydi."],
+    [SENTITURCA_LABEL, "Beklentim yuksekti ama filmi cok sikici buldum, yarisinda salonu terk ettim."],
+]
+
 TR_UPPER_MAP = str.maketrans({"İ": "i", "I": "ı", "Ç": "ç", "Ğ": "ğ", "Ö": "ö", "Ş": "ş", "Ü": "ü"})
 HTML_RE = re.compile(r"<[^>]+>")
 URL_RE = re.compile(r"https?://\S+|www\.\S+")
@@ -173,6 +186,10 @@ def on_gorev_change(gorev_label: str):
     return gr.update(choices=choices, value=choices[0])
 
 
+def on_example_select(gorev_label: str, _metin: str):
+    return on_gorev_change(gorev_label)
+
+
 with gr.Blocks(title="TR Kompakt Dil Modelleri Demo") as demo:
     gr.Markdown(
         "# Turkce Haber Siniflandirma / Duygu Analizi\n"
@@ -187,6 +204,7 @@ with gr.Blocks(title="TR Kompakt Dil Modelleri Demo") as demo:
         label="Model",
     )
     metin = gr.Textbox(lines=4, label="Metin", placeholder="Siniflandirilacak metni buraya yazin...")
+    gr.Examples(examples=EXAMPLES, inputs=[gorev, metin], outputs=model_sec, fn=on_example_select, label="Ornek metinler (sunum icin)")
     buton = gr.Button("Tahmin et", variant="primary")
     etiket = gr.Label(label="Tahmin / guven skoru")
     bilgi = gr.Markdown()

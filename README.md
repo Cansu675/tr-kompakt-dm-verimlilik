@@ -126,7 +126,7 @@ Colab'daki `cudf` / `pyarrow` uyumsuzluk uyarısı zararsızdır, yok sayılabil
 
 ### İstatistik
 - Tohumlar üzerinden ortalama ± standart sapma.
-- Model farkı: aynı test tahminleri üzerinde **McNemar testi** (exact, iki yönlü). Macro-F1 farkı için 1000 yeniden örneklemeli **bootstrap %95 güven aralığı**. Uygulama: `scripts/yerel_cikarim_uret.py` (örnek-bazlı tahmin üretir) + `scripts/istatistiksel_testler.py`; sonuçlar `results/*/istatistiksel_testler.txt`.
+- Model farkı: aynı test tahminleri üzerinde **McNemar testi** (exact, iki yönlü), SVM referansı dahil 4 model arasında ikili karşılaştırma. Macro-F1 farkı için 1000 yeniden örneklemeli **bootstrap %95 güven aralığı**. Uygulama: `scripts/yerel_cikarim_uret.py` (transformer tahminlerini üretir) + `scripts/svm_tahmin_ekle.py` (aynı test örneklerine `svm_pred` kolonunu ekler) + `scripts/istatistiksel_testler.py`; sonuçlar `results/*/istatistiksel_testler.txt`.
 - **Wilcoxon testi kullanılmaz:** 5 tohumla elde edilebilecek en küçük p değeri 0,0625 olduğundan anlamlılık testi için uygun değildir.
 
 ### Hedef eşikler (Form A, Hedef 1–5)

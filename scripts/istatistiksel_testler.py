@@ -1,8 +1,9 @@
 """McNemar testi ve bootstrap %95 guven araligi (CLAUDE.md SS6 - Istatistik).
 
 Girdi: results/{ttc3600_asil,sentiturca_asil}/predictions_seed42.csv
-       (scripts/yerel_cikarim_uret.py ile uretilir; her modelin ayni test
-       ornekleri uzerindeki tahminini tutar).
+       (scripts/yerel_cikarim_uret.py ile uretilir, scripts/svm_tahmin_ekle.py
+       ile svm_pred kolonu eklenir; her modelin ayni test ornekleri
+       uzerindeki tahminini tutar).
 
 Not: Wilcoxon kullanilmaz (5 tohumla en kucuk p degeri 0.0625, anlamlilik
 testi icin yetersiz). Burada McNemar/bootstrap, seed=42'nin (SEED_MAIN)
@@ -18,7 +19,7 @@ from scipy.stats import binomtest
 from sklearn.metrics import f1_score
 
 ROOT = Path(__file__).resolve().parents[1]
-MODEL_KEYS = ["berturk", "distilberturk", "mminilm"]
+MODEL_KEYS = ["svm", "berturk", "distilberturk", "mminilm"]
 N_BOOT = 1000
 RNG_SEED = 42
 

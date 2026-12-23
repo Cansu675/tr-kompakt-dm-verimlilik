@@ -15,7 +15,7 @@ verimlilik analizi.
 - **Ana fikir:** Tam boyutlu ve kompakt dil modellerinin Macro-F1 başarımı ile gecikme, bellek ve disk kullanımı arasındaki ödünleşimi, iki görevde (haber kategorisi + duygu analizi) aynı protokolle karşılaştırmak.
 - **Form A'nın özgün yönü:** Multilingual MiniLM'in Transformer gövdesi küçük (~21M), ama çok dilli kelime dağarcığı yüzünden gömme katmanı büyük (~96M). Bu sayede "küçük model" kavramının **parametre sayısıyla mı, işlem yüküyle mi** tanımlanması gerektiği sınanıyor.
 - **Ekip:** Pelin Öztürk 230290025 (veri, SVM, BERTurk), Zeynep Buse Gürbüz 230290037 (DistilBERTurk ve MiniLM ince ayarı), Cansu Keskin 230290055 (ölçümler, analiz, web arayüzü). Yürütücü ayrımı yok, roller eşit dağıtıldı.
-- **Durum (Aralık 2026):** Ön deneme, verimlilik ölçümleri, SVM referansı, küçültülmüş asıl deneyler (TTC-3600 ve SentiTurca, 3 tohum), Pareto grafikleri, McNemar/bootstrap istatistik testleri ve Gradio demosu tamamlandı. Kalanlar için bkz. [§8](#8-kalan-i̇şler).
+- **Durum (Aralık 2026):** Ön deneme, verimlilik ölçümleri, SVM referansı, küçültülmüş asıl deneyler (TTC-3600 ve SentiTurca, 3 tohum), Pareto grafikleri, SVM dahil 4 model arasında McNemar/bootstrap istatistik testleri ve Gradio demosu tamamlandı. Kalanlar için bkz. [§8](#8-kalan-i̇şler).
 
 ---
 
